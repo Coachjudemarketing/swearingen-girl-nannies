@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Request to Join – Swearingen Girl Nannie’s</title>
+  <style>
+    :root { --green: #0a7; --dark: #123; --muted: #667; --bg: #f6f8fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--dark); line-height: 1.45; }
+    .wrap { max-width: 480px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    h1 { font-size: 1.35rem; margin: 0 0 0.35rem; }
+    .sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin: 0.9rem 0 0.35rem; }
+    input, select, textarea { width: 100%; padding: 0.75rem 0.85rem; border: 1px solid #ccd; border-radius: 10px; font-size: 1rem; background: #fff; }
+    textarea { min-height: 90px; resize: vertical; }
+    .req { color: #c33; }
+    .hint { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+    button { width: 100%; margin-top: 1.25rem; padding: 0.95rem; border: none; border-radius: 12px; background: var(--green); color: #fff; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+    button:active { opacity: 0.9; }
+    .note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); }
+    .success { display: none; text-align: center; padding: 2rem 1rem; }
+    .success.show { display: block; }
+    .form.hide { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="formPanel" class="form">
+      <h1>Request to Join</h1>
+      <p class="sub">Swearingen Girl Nannie’s – Jacksonville. Light screening so Jaycee & Rhyan can approve families first.</p>
+
+      <label>Parent / Guardian Full Name <span class="req">*</span></label>
+      <input id="name" type="text" required autocomplete="name" placeholder="Full name" />
+
+      <label>Phone Number <span class="req">*</span></label>
+      <input id="phone" type="tel" required autocomplete="tel" placeholder="904-xxx-xxxx" />
+
+      <label>Email <span class="req">*</span></label>
+      <input id="email" type="email" required autocomplete="email" placeholder="you@email.com" />
+
+      <label>Number of Children <span class="req">*</span></label>
+      <select id="kids" required>
+        <option value="">Select…</option>
+        <option>1</option><option>2</option><option>3</option><option>4+</option>
+      </select>
+
+      <label>Ages of Children <span class="hint">(optional)</span></label>
+      <input id="ages" type="text" placeholder="e.g. 3 and 6" />
+
+      <label>Special Needs, Allergies, or Notes <span class="hint">(optional)</span></label>
+      <textarea id="notes" placeholder="Anything important for the girls to know"></textarea>
+
+      <label>General Area of Jacksonville <span class="hint">(optional)</span></label>
+      <input id="area" type="text" placeholder="Neighborhood or zip" />
+
+      <button type="button" id="submitBtn">Submit Request</button>
+      <p class="note">Only approved families receive the booking link. Jaycee reviews every request.</p>
+    </div>
+
+    <div id="successPanel" class="success">
+      <h1>Request sent</h1>
+      <p>Thank you. Jaycee will review your request. If approved, you will receive the link to book a sit.</p>
+      <button type="button" id="textBtn" style="margin-top:1.5rem">Text Jaycee (one-tap)</button>
+    </div>
+  </div>
+  <script>
+    const PHONE = '9045374110';
+    function val(id) { return (document.getElementById(id).value || '').trim(); }
+    document.getElementById('submitBtn').addEventListener('click', function () {
+      const name = val('name'), phone = val('phone'), email = val('email'), kids = val('kids');
+      if (!name || !phone || !email || !kids) { alert('Please fill in the required fields (name, phone, email, number of children).'); return; }
+      const ages = val('ages'), notes = val('notes'), area = val('area');
+      const body = [
+        'Request to Join – Swearingen Girl Nannie\'s',
+        '',
+        'Name: ' + name,
+        'Phone: ' + phone,
+        'Email: ' + email,
+        'Children: ' + kids,
+        ages ? 'Ages: ' + ages : '',
+        notes ? 'Notes: ' + notes : '',
+        area ? 'Area: ' + area : ''
+      ].filter(Boolean).join('\n');
+      window.__smsBody = body;
+      document.getElementById('formPanel').classList.add('hide');
+      document.getElementById('successPanel').classList.add('show');
+    });
+    document.getElementById('textBtn').addEventListener('click', function () {
+      const body = window.__smsBody || 'Request to Join';
+      const url = 'sms:' + PHONE + '?&body=' + encodeURIComponent(body);
+      window.location.href = url;
+    });
+  </script>
+</body>
+</html>
