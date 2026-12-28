@@ -1,0 +1,94 @@
+Swearingen Girl Nannie’s – Google Calendar Integration
+======================================================
+How the girls can use Google Calendar with the booking system.
+
+
+WHY USE A SHARED CALENDAR
+-------------------------
+- Both Jaycee and Rhyan see the same sitting jobs in one place
+- Easy to avoid double-booking
+- Parents can be invited to the event (optional)
+- Works on phone automatically
+- Can later be automated from the Book a Sit form
+
+
+LEVEL 1 – MANUAL SHARED CALENDAR (Start here – zero code)
+---------------------------------------------------------
+1. Create a new calendar under the business Gmail (or Jaycee’s account)
+   Name ideas:
+   - Swearingen Girl Nannie’s
+   - Jaycee & Rhyan Sits
+   - SGN Bookings
+
+2. Share it with the other sister (and Dad if desired)
+   Permission recommendation:
+   - “Make changes to events” so both girls can add/edit jobs
+   - Or “See all event details” if one only needs to view
+
+3. How to share:
+   - Open Google Calendar on a computer
+   - Hover over the calendar name → three dots → Settings and sharing
+   - Under “Share with specific people” → Add people → enter email → choose permission → Send
+
+4. When a booking is confirmed:
+   - Manually create an event
+   - Title example: “Sit for [Parent Name] – [ages]”
+   - Add location (address), description (special needs, notes, phone)
+   - Optional: invite the parent’s email so they get the event too
+
+This alone is already very useful and keeps everything organized.
+
+
+LEVEL 2 – AUTOMATIC EVENTS FROM THE BOOKING FORM (Apps Script)
+--------------------------------------------------------------
+Once the Book a Sit Google Form is working, a short free Apps Script can:
+- Create a calendar event automatically when a new booking is submitted
+  (or only when Status is changed to “Confirmed”)
+- Put the parent name, kids, address, and notes into the event
+- Optionally invite the parent by email
+
+This is the same type of simple script used for email notifications.
+I can write the exact copy-paste code when you’re ready.
+
+Typical flow with automation:
+1. Parent submits Book a Sit form
+2. Response lands in the Sheet + Jaycee gets an email
+3. Jaycee reviews and sets Status = Confirmed
+4. Script creates the calendar event (or creates it immediately on form submit if you prefer)
+
+
+LEVEL 3 – ADD-ONS (No-code alternative)
+---------------------------------------
+Google Workspace Marketplace has free or low-cost add-ons such as:
+- Calendar Events Creator
+- Calendar Event Automator
+- Form to Calendar Events Plus
+
+These can turn Form responses or Sheet rows into calendar events without writing code.
+They are convenient but give Google permission to access your calendars and forms, so the free Apps Script route is often cleaner for a small family business.
+
+
+RECOMMENDED SETUP FOR THE GIRLS
+-------------------------------
+1. Create one shared calendar called “Swearingen Girl Nannie’s”
+2. Share it with both sisters (Make changes permission)
+3. Use it manually at first when jobs are confirmed
+4. Later add the Apps Script so confirmed bookings appear on the calendar automatically
+
+This keeps the system simple, private, and under their control.
+
+
+EXTRA TIPS
+----------
+- Color-code events by sitter (Jaycee = one color, Rhyan = another)
+- Add a short description template: Parent phone, kids’ ages, special needs, rate
+- Turn on notifications so the phone reminds them the day before or 1 hour before
+- Keep personal calendars separate from the business one
+
+
+I can provide:
+- Exact steps with screenshots-style instructions for creating & sharing the calendar
+- Ready-to-paste Apps Script that creates events from the Book a Sit form
+- A simple event title + description template the girls can use
+
+Just tell me which piece you want next.

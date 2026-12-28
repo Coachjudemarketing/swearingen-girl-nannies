@@ -1,0 +1,53 @@
+Swearingen Girl Nannie’s – Business Email & Google Sheets
+=======================================================
+
+RECOMMENDED BUSINESS EMAIL
+--------------------------
+Primary suggestion (clean & professional):
+  SwearingenGirlNannies@gmail.com
+
+Good alternatives if the first is taken:
+  SwearingenNanniesJax@gmail.com
+  JayceeAndRhyanNannies@gmail.com
+  SGNanniesJax@gmail.com
+  SwearingenSistersSitters@gmail.com
+
+How to create it (5 minutes):
+1. On a computer or phone go to accounts.google.com
+2. Create a new Google Account
+3. Use one of the addresses above
+4. Recovery email/phone: use Dad’s or Jaycee’s personal number so you can always get back in
+5. Turn on 2-Step Verification (very important)
+
+What this email is for:
+- Shared inbox the girls (and you) can both check
+- Place to keep Google Sheets (bookings, expenses, approved families)
+- Professional look when parents email
+- Easy to hand off later if needed
+
+
+GOOGLE SHEETS TO CREATE (all owned by the new Gmail)
+----------------------------------------------------
+1. Approved Families
+   Columns: Date Approved | Parent Name | Phone | Email | # Kids | Ages | Special Needs / Notes | Status (Active / On Hold) | Approved By
+
+2. Booking Log
+   Columns: Date Requested | Parent Name | Phone | Email | Date of Sit | Time | Hours | Preferred Sitter | Notes | Status (Pending / Confirmed / Completed / Cancelled) | Amount Charged
+
+3. Expenses & Costs
+   Columns: Date | Description | Category (Supplies / Transport / Training / Marketing / Other) | Amount | Paid By | Notes | Receipt Link (optional)
+
+4. Simple Income Tracker (optional but useful)
+   Columns: Date | Client | Hours | Rate | Total | Payment Method | Notes
+
+Tip: Create a folder in Google Drive called “Swearingen Girl Nannies – Business” and put all four sheets inside it. Share the folder with Jaycee and Rhyan (edit access) and with Dad (edit or view).
+
+
+QUICK EXPENSE CATEGORIES TO START WITH
+--------------------------------------
+- Training / CPR / First Aid
+- Flyers / Marketing
+- Transportation (gas, Uber if ever needed)
+- Supplies (snacks, first-aid kit items, activity materials)
+- Phone / data
+- Other

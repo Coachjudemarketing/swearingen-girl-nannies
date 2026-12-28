@@ -1,0 +1,107 @@
+Swearingen Girl Nannie’s – Google Forms Setup (Easiest for Jaycee)
+===================================================================
+
+WHY GOOGLE FORMS
+----------------
+- Free and already on her phone
+- Answers go straight into a Google Sheet she owns
+- No coding or hosting needed
+- She can review requests and mark Approved / Declined right in the Sheet
+- Perfect for the safety workflow
+
+
+BEFORE YOU START
+----------------
+1. Create the business Gmail first (see 01-EMAIL-AND-SHEETS-SETUP.txt)
+   Recommended: SwearingenGirlNannies@gmail.com
+2. Sign in to that Gmail on the computer or phone you will use to build the forms.
+
+
+FORM 1 – REQUEST TO JOIN (Vetting / Approval)
+---------------------------------------------
+Purpose: Light screening. Only after Jaycee approves does the family get the real booking link.
+
+Create a new Google Form titled:
+  “Swearingen Girl Nannie’s – Request to Join”
+
+Questions (set the first four as Required):
+
+1. Parent / Guardian Full Name          → Short answer   (Required)
+2. Phone Number                         → Short answer   (Required)
+3. Email Address                        → Short answer   (Required)
+4. Number of Children                   → Multiple choice: 1 / 2 / 3 / 4+   (Required)
+5. Ages of Children                     → Short answer   (Optional)
+6. Special Needs, Allergies, or Important Notes → Paragraph (Optional)
+7. General Area of Jacksonville         → Short answer   (Optional)
+8. How did you hear about us?           → Multiple choice or Short answer (Optional)
+
+Form settings recommendations:
+- Collect email addresses: On (or rely on the Email question)
+- Limit to 1 response: Off (families may re-apply later)
+- Show progress bar: On
+- Confirmation message: 
+  “Thank you. Jaycee will review your request. If approved, you will receive the link to request sitting.”
+
+After creating the form:
+- Click Responses → Link to Sheets → Create a new spreadsheet
+- Name the Sheet: “Approved Families – Requests”
+- Add an extra column on the right called “Status” (Pending / Approved / Declined)
+- Share the Sheet with Jaycee and Rhyan (edit access)
+
+
+FORM 2 – BOOK A SIT (Only for Approved Families)
+------------------------------------------------
+Purpose: Full booking request. Share this link ONLY with families Jaycee has already approved.
+
+Create a second Google Form titled:
+  “Swearingen Girl Nannie’s – Book a Sit (Approved Families Only)”
+
+Questions:
+
+Required:
+1. Parent / Guardian Full Name          → Short answer
+2. Phone Number                         → Short answer
+3. Email Address                        → Short answer
+
+Optional (but useful):
+4. Address                              → Short answer
+5. Emergency Contact (Name & Phone)     → Short answer
+6. Number of Children                   → Multiple choice 1 / 2 / 3 / 4+
+7. Ages of Children                     → Short answer
+8. Preferred Date                       → Date
+9. Preferred Time                       → Time or Short answer
+10. Estimated Hours                     → Multiple choice: 1–2 / 2–4 / 4–6 / 6+ / Overnight
+11. Preferred Sitter                    → Multiple choice: Jaycee / Rhyan / Either
+12. Allergies / Special Needs           → Paragraph
+13. Additional Notes                    → Paragraph
+14. How did you hear about us?          → Short answer or Multiple choice
+
+Confirmation message example:
+  “Thank you! Your request has been sent. Jaycee or Rhyan will confirm availability soon.”
+
+Link this form’s Responses to a new Sheet named “Booking Log”.
+
+
+HOW THE SAFETY FLOW WORKS WITH GOOGLE FORMS
+-------------------------------------------
+1. Parent fills Form 1 (Request to Join).
+2. Response appears in the “Approved Families – Requests” Sheet.
+3. Jaycee reviews on her phone → changes Status to Approved or Declined.
+4. If Approved:
+   - She adds the parent to the private Facebook Group
+   - She texts or emails them the link to Form 2 (Book a Sit)
+5. Only approved families ever see Form 2.
+6. Unapproved families have no further contact path.
+
+
+SHARING THE FORMS
+-----------------
+- Form 1 (Request to Join): Can be shared more widely (Facebook Group description, flyer QR code, text to interested parents)
+- Form 2 (Book a Sit): Keep private. Only send the link after approval.
+
+
+QUICK TIPS FOR JAYCEE
+---------------------
+- On her phone she can open the Sheets app or just the Google Forms app to see new responses.
+- She can add a note in the Status column (“Approved – sent booking link 12/22”).
+- Both forms stay under the business Gmail so everything stays organized in one place.

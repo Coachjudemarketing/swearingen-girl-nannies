@@ -1,0 +1,91 @@
+Swearingen Girl Nannie’s – Google Sheets Automation Guide
+=========================================================
+Practical options ranked from easiest to more powerful.
+All of these work with the business Gmail + Google Forms setup.
+
+
+LEVEL 1 – ZERO CODE (Do these first)
+------------------------------------
+These require no scripting and work immediately.
+
+A. Built-in Form email notification
+   1. Open the Google Form
+   2. Go to the Responses tab
+   3. Click the three-dot menu (⋮)
+   4. Turn on “Get email notifications for new responses”
+   → Jaycee (or whoever owns the form) gets an email every time someone submits.
+   Note: The email only says “new response” + a link. It does NOT include the answers.
+
+B. Link Form → Google Sheet (you already planned this)
+   - Responses appear as new rows automatically in real time.
+
+C. Add a Status column in the Sheet
+   - After the form responses columns, add a column called “Status”
+   - Use data validation (Dropdown): Pending / Approved / Declined / On Hold
+   - Jaycee just changes the dropdown on her phone.
+
+D. Conditional formatting (color coding)
+   - Format → Conditional formatting
+   - If Status = “Approved” → green background
+   - If Status = “Declined” → light red
+   - If Status = “Pending” → yellow
+   Makes the list easy to scan.
+
+E. Create an “Approved Families” view
+   - New tab in the same spreadsheet
+   - Use a FILTER formula so only Approved rows show:
+     =FILTER('Form Responses 1'!A:Z, 'Form Responses 1'!StatusColumn="Approved")
+   - This becomes the clean list of families who can receive the booking form link.
+
+
+LEVEL 2 – SIMPLE APPS SCRIPT (Recommended next step)
+----------------------------------------------------
+This is free, lives inside Google, and is copy-paste friendly.
+It lets the email actually contain the parent’s answers.
+
+What it can do for you:
+- When someone submits the Request to Join form → email Jaycee with Name, Phone, Email, # of kids, special needs, etc.
+- Automatically set Status = “Pending” on the new row
+- (Optional later) When Status is changed to “Approved”, send a different notification or copy the row to an Approved sheet
+
+How to set it up (high-level):
+1. Open the Google Sheet that receives the form responses
+2. Extensions → Apps Script
+3. Paste a simple onFormSubmit function (I can give you the exact code when you’re ready)
+4. Set a trigger: “On form submit”
+5. Authorize once (it will ask permission to send email)
+
+This is the single most useful upgrade for the girls — they get a real notification with the details instead of just “new response.”
+
+
+LEVEL 3 – EXTERNAL TOOLS (Only if you need more later)
+------------------------------------------------------
+Zapier Free: 100 tasks/month, limited to simple 2-step automations
+Make.com Free: 1,000 credits/month, more flexible
+
+For a small babysitting service these are usually unnecessary.
+Google’s native tools + a short Apps Script are more than enough and stay free forever.
+
+
+RECOMMENDED ORDER FOR SWEARINGEN GIRL NANNIE’S
+----------------------------------------------
+1. Create business Gmail + two Google Forms (already planned)
+2. Turn on the built-in “Get email notifications” on both forms
+3. Add Status column + color coding in the Sheets
+4. Create a filtered “Approved Families” tab
+5. When you’re ready for better emails → add the simple Apps Script that sends the actual answers to Jaycee
+
+That combination gives:
+- Instant awareness of new requests
+- Easy approval workflow on her phone
+- Clean list of approved families
+- Expense & booking tracking in the same Drive folder
+- No monthly fees
+
+
+I can provide the exact Apps Script code (copy-paste ready) for:
+- Emailing Jaycee the full details of every new Request to Join
+- Emailing her when a new Book a Sit request arrives
+- Auto-setting Status = Pending
+
+Just say the word and I’ll write the scripts tailored to your column names.
