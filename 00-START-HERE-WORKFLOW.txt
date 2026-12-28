@@ -1,0 +1,61 @@
+Swearingen Girl Nannie’s – Complete Starting Workflow
+=====================================================
+Merry Christmas – this is the practical system that protects the girls and keeps things organized.
+
+
+STEP-BY-STEP LAUNCH ORDER (Updated – Google Forms recommended)
+---------------------------------------------------------------
+1. Create the business Gmail
+   → See file: 01-EMAIL-AND-SHEETS-SETUP.txt
+   Recommended: SwearingenGirlNannies@gmail.com
+
+2. Create two Google Forms (easiest for Jaycee)
+   → See file: 03-GOOGLE-FORMS-SETUP.txt
+   - Form 1: Request to Join (vetting)
+   - Form 2: Book a Sit (only shared with approved families)
+   Both forms automatically save answers into Google Sheets under the business Gmail.
+
+3. Create the private Facebook Group / Community under Jaycee’s account
+   → See file: 02-SAFETY-AND-FACEBOOK-COMMUNITY.txt
+   Set membership approval to ON (only admins approve)
+   Put the Form 1 link in the Group description or a pinned post.
+
+4. Jaycee reviews Form 1 responses in the linked Google Sheet.
+   - Approve → add parent to Facebook Group + send them the Form 2 link
+   - Decline → simply leave Status as Declined. No further contact needed.
+
+5. Optional: Keep the HTML versions (request-to-join.html and booking.html)
+   as nicer-looking alternatives or for later website use.
+   The Google Forms path is the fastest and easiest for daily use.
+
+
+WHY THIS IS SAFER
+-----------------
+- Unknown parents cannot reach the girls directly for jobs.
+- The girls never have to reject someone face-to-face or by ongoing text.
+- Unapproved people have no open channel.
+- Everything stays under the girls’ control.
+
+
+FILES IN THIS FOLDER
+--------------------
+00-START-HERE-WORKFLOW.txt          ← you are here
+01-EMAIL-AND-SHEETS-SETUP.txt       ← Gmail + Sheets + expenses
+02-SAFETY-AND-FACEBOOK-COMMUNITY.txt
+03-GOOGLE-FORMS-SETUP.txt           ← detailed Google Forms instructions (recommended)
+04-GOOGLE-SHEETS-AUTOMATION.txt     ← notifications, Status column, Apps Script options
+05-GOOGLE-CALENDAR-INTEGRATION.txt  ← shared calendar + auto events from bookings
+request-to-join.html                ← light vetting form (HTML version)
+booking.html                        ← full booking form (HTML version)
+
+
+NEXT WHEN YOU’RE READY
+----------------------
+- Create the Gmail + the two Google Forms (biggest impact right now)
+- Create the private Facebook Group
+- Turn on email notifications + Status column (see 04)
+- Create a shared Google Calendar for the girls (see 05)
+- Later: Apps Script for better emails/calendar events, or native SwiftUI iOS app
+
+You now have a clear, safe, workable system.
+Proud of what you’re building for Jaycee and Rhyan.

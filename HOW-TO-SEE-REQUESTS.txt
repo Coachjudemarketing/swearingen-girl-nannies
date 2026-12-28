@@ -1,0 +1,30 @@
+Swearingen Girl Nannie’s – How the girls can see booking requests
+================================================================
+
+1. ONE-TAP TEXT (already working)
+   - Parent fills the form → taps “Text Jaycee (one-tap)”
+   - Messages app opens with the full booking already written
+   - Number used: 9045374110 (Jaycee Dakota)
+   - This is the fastest way for now.
+
+2. EMAIL NOTIFICATIONS (recommended next step – free)
+   - Go to https://formspree.io and create a free account
+   - Create a new form → copy the form endpoint (looks like https://formspree.io/f/xxxxxx)
+   - Tell me the endpoint and I will update the booking form so every request also emails you automatically
+   - You can also forward those emails into a Google Sheet later if you want.
+
+3. GOOGLE SHEET (for a shared list the girls can both see)
+   Option A (easiest):
+   - Create a Google Form with the same fields
+   - Link the Google Form responses to a Google Sheet
+   - Share the Sheet with Jaycee and Rhyan
+   - You can keep the nice custom form and also give parents the Google Form link if needed
+
+   Option B:
+   - After Formspree is connected, use Zapier or Make.com (free tiers) to send each submission into a Google Sheet automatically.
+
+4. FUTURE NATIVE APP
+   - Next request can turn this into a SwiftUI starter project for Xcode (true iOS / iPadOS app).
+
+Current form file: booking.html
+Phone for one-tap text: 9045374110 (Jaycee)
