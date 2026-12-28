@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Book a Sit – Swearingen Girl Nannie’s</title>
+  <style>
+    :root { --green: #0a7; --dark: #123; --muted: #667; --bg: #f6f8fa; --err: #c33; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--dark); line-height: 1.45; }
+    .wrap { max-width: 480px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    h1 { font-size: 1.35rem; margin: 0 0 0.25rem; }
+    .sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.1rem; }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin: 0.85rem 0 0.3rem; }
+    label .req { color: var(--err); }
+    label .opt { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+    input, select, textarea { width: 100%; padding: 0.75rem 0.85rem; border: 1px solid #ccd; border-radius: 10px; font-size: 1rem; background: #fff; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--green); border-color: transparent; }
+    textarea { min-height: 80px; resize: vertical; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    @media (max-width: 400px) { .row { grid-template-columns: 1fr; } }
+    button { width: 100%; margin-top: 1.15rem; padding: 0.95rem; border: none; border-radius: 12px; background: var(--green); color: #fff; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+    button.secondary { background: #036; margin-top: 0.6rem; }
+    button:active { opacity: 0.9; }
+    .note { margin-top: 0.9rem; font-size: 0.85rem; color: var(--muted); }
+    .err { color: var(--err); font-size: 0.8rem; margin-top: 0.25rem; display: none; }
+    .err.show { display: block; }
+    .card { background: #fff; border-radius: 14px; padding: 1.1rem 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+    .success { display: none; text-align: center; }
+    .success.show { display: block; }
+    .form.hide { display: none; }
+    .summary { text-align: left; background: #f0f4f2; border-radius: 10px; padding: 0.9rem; font-size: 0.9rem; white-space: pre-wrap; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="formCard" class="card form">
+      <h1>Book a Sit</h1>
+      <p class="sub">Swearingen Girl Nannie’s – for approved families. Only name, phone & email are required.</p>
+
+      <label>Parent / Guardian Name <span class="req">*</span></label>
+      <input id="parentName" type="text" required autocomplete="name" placeholder="Full name" />
+      <div class="err" id="errName">Please enter your name</div>
+
+      <label>Phone Number <span class="req">*</span></label>
+      <input id="phone" type="tel" required autocomplete="tel" placeholder="(904) 555-1234" />
+      <div class="err" id="errPhone">Please enter a valid phone number</div>
+
+      <label>Email <span class="req">*</span></label>
+      <input id="email" type="email" required autocomplete="email" placeholder="you@email.com" />
+      <div class="err" id="errEmail">Please enter a valid email</div>
+
+      <label>Address <span class="opt">(optional)</span></label>
+      <input id="address" type="text" autocomplete="street-address" placeholder="Street, City" />
+
+      <label>Emergency Contact <span class="opt">(optional)</span></label>
+      <input id="emergency" type="text" placeholder="Name & phone" />
+
+      <div class="row">
+        <div>
+          <label>Number of Children <span class="opt">(optional)</span></label>
+          <select id="kids">
+            <option value="">Select…</option>
+            <option>1</option><option>2</option><option>3</option><option>4+</option>
+          </select>
+        </div>
+        <div>
+          <label>Ages <span class="opt">(optional)</span></label>
+          <input id="ages" type="text" placeholder="e.g. 3, 6" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Preferred Date <span class="opt">(optional)</span></label>
+          <input id="date" type="date" />
+        </div>
+        <div>
+          <label>Preferred Time <span class="opt">(optional)</span></label>
+          <input id="time" type="time" />
+        </div>
+      </div>
+
+      <label>Estimated Hours <span class="opt">(optional)</span></label>
+      <select id="hours">
+        <option value="">Select…</option>
+        <option>1–2 hours</option>
+        <option>2–4 hours</option>
+        <option>4–6 hours</option>
+        <option>6+ hours</option>
+        <option>Overnight</option>
+      </select>
+
+      <label>Preferred Sitter <span class="opt">(optional)</span></label>
+      <select id="sitter">
+        <option value="">Either</option>
+        <option>Jaycee</option>
+        <option>Rhyan</option>
+      </select>
+
+      <label>Allergies / Special Needs <span class="opt">(optional)</span></label>
+      <textarea id="allergies" placeholder="Any allergies, medical notes, or special instructions"></textarea>
+
+      <label>Additional Notes <span class="opt">(optional)</span></label>
+      <textarea id="notes" placeholder="Anything else we should know?"></textarea>
+
+      <button type="button" id="submitBtn">Request Booking</button>
+      <p class="note">After you submit, you can one-tap text Jaycee with the booking details already filled in.</p>
+    </div>
+
+    <div id="successCard" class="card success">
+      <h1>Request ready</h1>
+      <p>Tap below to open Messages with the booking already written for Jaycee.</p>
+      <div class="summary" id="summary"></div>
+      <button type="button" id="textBtn">Text Jaycee (one-tap)</button>
+      <button type="button" class="secondary" id="copyBtn">Copy Summary</button>
+    </div>
+  </div>
+  <script>
+    const PHONE = '9045374110'; // Jaycee Dakota
+    function v(id) { return (document.getElementById(id).value || '').trim(); }
+    function showErr(id, on) { document.getElementById(id).classList.toggle('show', !!on); }
+
+    document.getElementById('submitBtn').addEventListener('click', function () {
+      const name = v('parentName'), phone = v('phone'), email = v('email');
+      let ok = true;
+      showErr('errName', !name); if (!name) ok = false;
+      showErr('errPhone', !phone); if (!phone) ok = false;
+      showErr('errEmail', !email || email.indexOf('@') < 0); if (!email || email.indexOf('@') < 0) ok = false;
+      if (!ok) return;
+
+      const lines = [
+        'Book a Sit – Swearingen Girl Nannie\'s',
+        '',
+        'Parent: ' + name,
+        'Phone: ' + phone,
+        'Email: ' + email
+      ];
+      const address = v('address'); if (address) lines.push('Address: ' + address);
+      const emergency = v('emergency'); if (emergency) lines.push('Emergency: ' + emergency);
+      const kids = v('kids'); if (kids) lines.push('Children: ' + kids);
+      const ages = v('ages'); if (ages) lines.push('Ages: ' + ages);
+      const date = v('date'); if (date) lines.push('Date: ' + date);
+      const time = v('time'); if (time) lines.push('Time: ' + time);
+      const hours = v('hours'); if (hours) lines.push('Hours: ' + hours);
+      const sitter = v('sitter'); if (sitter) lines.push('Preferred sitter: ' + sitter);
+      const allergies = v('allergies'); if (allergies) lines.push('Allergies/Needs: ' + allergies);
+      const notes = v('notes'); if (notes) lines.push('Notes: ' + notes);
+
+      window.__smsBody = lines.join('\n');
+      document.getElementById('summary').textContent = window.__smsBody;
+      document.getElementById('formCard').classList.add('hide');
+      document.getElementById('successCard').classList.add('show');
+    });
+
+    document.getElementById('textBtn').addEventListener('click', function () {
+      const body = window.__smsBody || 'Book a Sit request';
+      window.location.href = 'sms:' + PHONE + '?&body=' + encodeURIComponent(body);
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      const t = window.__smsBody || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(function () { alert('Copied'); });
+      } else {
+        prompt('Copy this:', t);
+      }
+    });
+  </script>
+</body>
+</html>
